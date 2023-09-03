@@ -2,4 +2,5 @@
 
 # git
 * [what is git?](https://github.com/maimohamed-alaa/project-two/wiki/git)
-  * [what is git?](https://github.com/maimohamed-alaa/project-two/wiki/git)
+  * git video
+  * ex git 
