@@ -2,5 +2,5 @@
 
 # git
 * [what is git?](https://github.com/maimohamed-alaa/project-two/wiki/git)
-  * git video
+  * [git video](https://github.com/maimohamed-alaa/project-two/wiki/what-is-git%3F#git-video)
   * ex git :
