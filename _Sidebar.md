@@ -3,4 +3,4 @@
 # git
 * [what is git?](https://github.com/maimohamed-alaa/project-two/wiki/git)
   * [git video](https://github.com/maimohamed-alaa/project-two/wiki/what-is-git%3F#git-video)
-  * [ex git :](ttps://github.com/maimohamed-alaa/project-two/wiki/what-is-git%3F#ex-git-)
+  * [ex git :](https://github.com/maimohamed-alaa/project-two/wiki/git)
