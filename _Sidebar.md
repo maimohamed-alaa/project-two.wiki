@@ -7,5 +7,5 @@
 
 # project-two
 
-* [what is project-two?](https://github.com/maimohamed-alaa/project-two/wiki/what-is-project%E2%80%90two%3F#what-is-project-two)
+[project-two](https://github.com/maimohamed-alaa/project-two/wiki/project%E2%80%90two)
  
