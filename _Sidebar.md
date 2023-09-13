@@ -8,5 +8,4 @@
 # project-two
 
 * [what is project-two?](https://github.com/maimohamed-alaa/project-two/wiki/what-is-project%E2%80%90two%3F#what-is-project-two)
-  * [project link](https://github.com/maimohamed-alaa/project-two/wiki/what-is-project%E2%80%90two%3F#project-link-)
-  * [project image](https://github.com/maimohamed-alaa/project-two/wiki/what-is-project%E2%80%90two%3F#project-image-)
+ 
